@@ -1,6 +1,6 @@
 # k-perf-throughput
 
-K1191 · 吞吐率采样 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1191 · 吞吐率采样 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 吞吐率采样器，校验采样窗口时长不低于最小窗口阈值并汇总总操作数与每秒吞吐率（ops/s）。
 
@@ -11,7 +11,7 @@ K1191 · 吞吐率采样 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_throughput;`：
 
 ```sh
-k add kense-labs/k-perf-throughput --version "^0.1.0"
+k add kense-labs/k-perf-throughput --version "^0.1.1"
 k lock
 k audit
 ```
