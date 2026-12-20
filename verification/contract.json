@@ -1,0 +1,8 @@
+{
+  "scope": "吞吐率采样器，校验采样窗口时长不低于最小窗口阈值并汇总总操作数与每秒吞吐率（ops/s）。",
+  "domain": "采样窗口毫秒数、操作计数与最小窗口校验共 32 组吞吐率采样。",
+  "mutant": [
+    "    if window_ms < min_window_ms || ops < 0 {",
+    "    if window_ms <= 0 || ops < 0 {"
+  ]
+}
