@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_throughput_core;
 
 import std;
 

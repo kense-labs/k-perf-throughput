@@ -1,7 +1,7 @@
 namespace perf_throughput;
 
 import std;
-import .internal.core;
+import .internal.perf_throughput_core;
 
 struct ThroughputSample {
     ok:          bool = false,
@@ -22,6 +22,6 @@ fn sample_rate(ops: i64, window_ms: i64, min_window_ms: i64) -> ThroughputSample
     if window_ms < min_window_ms || ops < 0 {
         return ThroughputSample { ok: false, rc: 1, .. };
     }
-    let rate = core::calc_ops_per_sec(ops, window_ms);
+    let rate = perf_throughput_core::calc_ops_per_sec(ops, window_ms);
     return ThroughputSample { ok: true, rc: 0, ops_per_sec: rate, window_ms: window_ms };
 }
