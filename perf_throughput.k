@@ -10,12 +10,12 @@ struct ThroughputSample {
     window_ms:   i64  = 0,
 }
 
-fn throughput_diagnostic(rc: i64) -> const u8[:] {
+inline fn throughput_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "sampling window too short or negative operation count";
 }
 
-fn sample_rate(ops: i64, window_ms: i64, min_window_ms: i64) -> ThroughputSample {
+inline fn sample_rate(ops: i64, window_ms: i64, min_window_ms: i64) -> ThroughputSample {
     if min_window_ms <= 0 {
         return ThroughputSample { ok: false, rc: 1, .. };
     }
